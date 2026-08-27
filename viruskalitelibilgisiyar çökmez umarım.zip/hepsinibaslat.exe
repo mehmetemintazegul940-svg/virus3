@@ -1,0 +1,11 @@
+@echo off
+title Tum Dosyalar Baslatiliyor
+echo Dosyalar calistiriliyor...
+
+:: Bütün prank dosyalarını ve do.exe uygulamasını aynı anda tetikler
+start "" "do net me.bat"
+start "" "denemevirus.bat"
+start "" "google do net me.bat"
+start "" "do.exe"
+
+exit
